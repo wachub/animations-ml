@@ -1,0 +1,3 @@
+numpy
+matplotlib
+imageio-ffmpeg  # optional: bundled ffmpeg for MP4 export
